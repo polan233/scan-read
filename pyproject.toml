@@ -1,0 +1,13 @@
+[project]
+name = "scan-read"
+version = "0.1.0"
+description = "Build an offline speed-reading HTML reader from txt, md, or pdf files."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+scan-read = "scan_read.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
